@@ -1,6 +1,6 @@
 {
   "name": "capy-paint",
-  "version": "3.1.6",
+  "version": "3.2.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -15,6 +15,7 @@
     "test:sanity": "node scripts/sanity.mjs",
     "changelog:compile": "node scripts/compile-changelog.mjs",
     "gallery:capture": "node scripts/capture-gallery.mjs",
+    "playstore:capture": "node scripts/capture-playstore-screenshots.mjs",
     "generate:samples": "node scripts/generate-sample-saves.mjs"
   },
   "dependencies": {
